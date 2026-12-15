@@ -1,0 +1,5 @@
+Is GitHub repo se har developer pata laga sakta hai ki app banate time ya develop karte time ek developer ko konse konse rules follow karne hote hai.
+Aur in rules ke hisab se developer ko apne app main kaya kaya karna hoga ia bhi isma likha hai.
+Is main har ek rules ke sath likha hai wo kis catagory ke app main lagu hota hai.
+Konse rules har app main lagu hote hai.
+Developer ke app main kaya-kaya hone pe is rules ke hisab se app main kaya karna hai wo bhi likha hai.
