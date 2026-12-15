@@ -3,3 +3,4 @@ Aur in rules ke hisab se developer ko apne app main kaya kaya karna hoga ia bhi 
 Is main har ek rules ke sath likha hai wo kis catagory ke app main lagu hota hai.
 Konse rules har app main lagu hote hai.
 Developer ke app main kaya-kaya hone pe is rules ke hisab se app main kaya karna hai wo bhi likha hai.
+Is skill ko developers apne claude code, Manus, Freebuff code, Open code ya kisi bhi ai ya ai coding agent main install kar sakte hai. Aur us ai se pata laga sakta hai ki us developer ke app main konse konse rules ke hisab sa kaya kaya karna padega.
